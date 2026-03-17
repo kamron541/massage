@@ -1,0 +1,86 @@
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background-color: var(--sidebar-bg);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    z-index: 10;
+}
+
+.top-bar-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.toggle-sidebar {
+    margin-right: 5px;
+    color: var(--text-secondary);
+}
+
+.contact-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.top-bar-avatar-container {
+    position: relative;
+}
+
+.top-bar-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.online-dot-small {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    width: 10px;
+    height: 10px;
+    background-color: #31a24c;
+    border: 2px solid var(--messenger-bg);
+    border-radius: 50%;
+}
+
+.name-status h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.status-text {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.top-bar-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: var(--messenger-blue);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+}
+
+.icon-btn:hover {
+    background: var(--bubble-them);
+}
+
+.dark .icon-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
