@@ -9,6 +9,7 @@ import LogoutModal from './components/LogoutModal';
 import CallScreen from './components/CallScreen';
 import Login from './components/Login';
 import Logo from './components/Logo';
+import AdminDashboard from './components/AdminDashboard';
 import { Toaster, toast } from 'react-hot-toast';
 // import { contacts as initialContacts, initialMessages } from './data/mockData'; // Removed fake profiles
 import { supabase } from './supabaseClient';
@@ -678,6 +679,8 @@ function App() {
             onUpdateUser={handleUpdateUser}
             t={t}
           />
+        ) : activeView === 'admin' ? (
+          <AdminDashboard user={user} t={t} />
         ) : selectedChatId ? (
           <ChatWindow
             chat={currentChat}

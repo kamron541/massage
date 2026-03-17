@@ -5,7 +5,7 @@ import ThemeToggle from './ThemeToggle';
 import SettingsView from './SettingsView';
 import ProfileView from './ProfileView';
 import NotificationsView from './NotificationsView';
-import { Search, Edit, MoreHorizontal, LogOut, Settings, User, Bell, Globe, Users, Shield, ArrowLeft } from 'lucide-react';
+import { Search, Edit, MoreHorizontal, LogOut, Settings, User, Bell, Globe, Users, Shield, ArrowLeft, Star } from 'lucide-react';
 import { toast } from 'react-hot-toast';
 import './Sidebar.css';
 import Logo from './Logo';
@@ -98,6 +98,8 @@ const Sidebar = ({
     const ADMIN_EMAIL = 'ksolijonov6@gmail.com';
     const isAdmin = user?.email === ADMIN_EMAIL || 
                     user?.name?.toLowerCase().includes('ksolijonov') || 
+                    user?.name?.toLowerCase().includes('muhamadiyor') || 
+                    user?.name?.toLowerCase().includes('kamron') || 
                     localStorage.getItem('admin_bypass') === 'true';
     
     console.log('PulseChat Auth Debug:', { 
